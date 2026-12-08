@@ -27,6 +27,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.62.0 | [`v1.62.0`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/tree/v1.62.0) | [`4e15bd8`](https://github.com/shogo82148/actions-setup-redis/commit/4e15bd8c8cc5a7571b8abaf1903b7dbedfea083a) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/blob/v1.62.0/HARDENING.md) |
 | v1.63.0 | [`v1.63.0`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/tree/v1.63.0) | [`150906f`](https://github.com/shogo82148/actions-setup-redis/commit/150906fab87a5a47389690ecfe185c93119ae5dc) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/blob/v1.63.0/HARDENING.md) |
 | v1.64.0 | [`v1.64.0`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/tree/v1.64.0) | [`cc4735d`](https://github.com/shogo82148/actions-setup-redis/commit/cc4735da33e654601231009b94d3c8ea0a42bf24) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/blob/v1.64.0/HARDENING.md) |
+| v1.65.0 | [`v1.65.0`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/tree/v1.65.0) | [`2d66935`](https://github.com/shogo82148/actions-setup-redis/commit/2d66935bafa7bfd1dbdb2279fc798ec17a231616) | [`HARDENING.md`](https://github.com/chainguard-actions/shogo82148-actions-setup-redis/blob/v1.65.0/HARDENING.md) |
 
 ## Privacy
 
